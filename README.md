@@ -14,7 +14,9 @@ dan rate limit**.
 ```
 .
 ├── docs/
-│   └── alur-kerja.md            # Penjelasan detail alur kerja bug bounty
+│   ├── alur-kerja.md            # Penjelasan detail alur kerja bug bounty
+│   └── case-studies/
+│       └── superfluid-optimism-2026.md  # Bedah exploit & contoh bug report Superfluid (2026)
 ├── checklists/
 │   └── web-testing.md           # Checklist pengujian aplikasi web/API
 ├── templates/
@@ -81,6 +83,7 @@ Belajar & lab → Pilih program → Baca scope/policy → Recon → Pahami aplik
 ```
 
 Penjelasan lengkap: [docs/alur-kerja.md](docs/alur-kerja.md)
+Studi kasus (smart contract & contoh bug report): [docs/case-studies/superfluid-optimism-2026.md](docs/case-studies/superfluid-optimism-2026.md)
 
 ## 🔒 Privasi
 
