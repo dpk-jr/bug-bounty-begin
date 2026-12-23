@@ -14,15 +14,15 @@ dan rate limit**.
 ```
 .
 ├── docs/
-│   ├── alur-kerja.md            # Penjelasan detail alur kerja bug bounty
-│   └── case-studies/
-│       └── superfluid-optimism-2026.md  # Bedah exploit & contoh bug report Superfluid (2026)
+│   └── alur-kerja.md            # Penjelasan detail alur kerja bug bounty
 ├── checklists/
 │   └── web-testing.md           # Checklist pengujian aplikasi web/API
 ├── templates/
 │   ├── program-notes.md         # Catatan per program (scope, aturan, akun test)
 │   ├── recon-notes.md           # Catatan hasil recon & pemetaan aplikasi
 │   └── report.md                # Template laporan bug
+├── examples/
+│   └── bug-report-superfluid.md # Contoh asli bug report (smart contract / Critical)
 ├── scripts/
 │   ├── install-tools.sh         # Instal tools recon (Go + apt)
 │   ├── new-target.sh            # Buat folder kerja untuk program baru
@@ -83,7 +83,7 @@ Belajar & lab → Pilih program → Baca scope/policy → Recon → Pahami aplik
 ```
 
 Penjelasan lengkap: [docs/alur-kerja.md](docs/alur-kerja.md)
-Studi kasus (smart contract & contoh bug report): [docs/case-studies/superfluid-optimism-2026.md](docs/case-studies/superfluid-optimism-2026.md)
+Contoh bug report lengkap: [examples/bug-report-superfluid.md](examples/bug-report-superfluid.md)
 
 ## 🔒 Privasi
 
