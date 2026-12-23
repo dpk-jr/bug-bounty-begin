@@ -1,0 +1,3 @@
+# Contoh out-of-scope — selalu menang atas scope.txt
+blog.example.com
+*.internal.example.com

@@ -1,0 +1,4 @@
+# Contoh scope (example.com adalah domain reservasi IANA — aman untuk contoh)
+*.example.com
+example.com
+api.example.org

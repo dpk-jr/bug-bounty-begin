@@ -1,0 +1,24 @@
+# Data target bersifat rahasia — jangan pernah di-commit ke repo publik
+targets/*
+!targets/.gitkeep
+!targets/example/
+targets/example/recon/
+targets/example/reports/*
+!targets/example/reports/.gitkeep
+
+# Secrets & file lokal
+*.env.local
+.env
+*.key
+*.pem
+cookies*.txt
+
+# Burp / Caido project files
+*.burp
+*.caido
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
